@@ -1,0 +1,15 @@
+Water Level Indicator Using Arduino
+
+This project is designed to monitor the water level in a tank using an ultrasonic sensor and Arduino. The HC-SR04 ultrasonic sensor measures the distance between the sensor and the water surface. Based on the measured distance, the system indicates the water level and helps prevent water overflow.
+
+Components Used:
+
+- Arduino UNO
+- 10K potentiometer 
+- LEDs
+- Jumper Wires
+- Breadboard
+
+Platform: Tinkercad Simulation
+
+Objective: To create a simple and cost-effective water level monitoring system using Arduino.
